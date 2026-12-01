@@ -24,7 +24,7 @@ pattern_findings.json, pattern_findings.md                 → stage_2_results/
 
 ## Setup and Claude API
 
-Install the dependencies (Python 3.10 or newer) from the repository root. `requirements.txt` covers both the pipeline and `visualize_results.ipynb`:
+Install the dependencies (Python 3.10 or newer) from the repository root. `requirements.txt` .
 
 
 make a virtual env:           python -m venv .venv && source .venv/bin/activate
@@ -46,7 +46,6 @@ Raw transcripts go in `transcripts/` as plain-text `.txt` files . FOLLOW THE RUL
 - **The interviewer is labelled `Interviewer`** (`interviewer` and `Interviewer:` also work). Do not use the interviewer's real name: any other label (including a name) is not recognised and its speech is silently merged into the previous speaker's turn.
 - **Everything before the first speaker label is ignored.** Use these header lines for recording details (e.g. date, lab, student genders, `level: bachelors`), but don't include people's names there either.
 - **Do not put the label and the speech on the same line** (`Student 1: I think…` is not recognised as a turn).
-- **Anonymise names inside the speech**, e.g. replace a self-introduction with `I'm Student 1.`. The text is sent to the Claude API and cited quotes are copied verbatim into the outputs.
 - Language does not matter (English and Danish transcripts both work). Notes such as `[inaudible]` or `[agreement]` may stay in the text.
 
 ## Running the Pipeline
@@ -55,30 +54,33 @@ Run all commands from the repository root with the virtual environment active. T
 
 ```bash
 # 1. Segment each transcript into speaker turns (local, no API calls).
-#    → processed_transcripts/<interview-id>.json (records which transcript it came from)
-#    Check that the reported number of student turns matches the transcript.
 python pipeline/segment_transcript.py --input transcripts/example_kvant1_bachelors.txt \
   --interview-id I01
 python pipeline/segment_transcript.py --input transcripts/example_qmemory_masters.txt \
   --interview-id I02
 
 # 2. Stage 1 for each interview: Pass 1 + Pass 2 (4 API calls per interview)
-#    → stage_1_results/<interview-id>/pass1.json and pass2.json
 python pipeline/pipeline.py --interview-id I01 --processed processed_transcripts/I01.json
 python pipeline/pipeline.py --interview-id I02 --processed processed_transcripts/I02.json
 
 # 3. Aggregate all interviews in the folder (local, no API calls)
-#    → stage_1_results/aggregate_data.json and aggregate_report.md
 python pipeline/aggregate_stage1.py stage_1_results codebook.yaml
 
 # 4. Stage 2 pattern finding across interviews (1 API call)
-#    → stage_2_results/pattern_findings.json and pattern_findings.md
 python pipeline/analyze_patterens.py --stage1-dir stage_1_results --outdir stage_2_results
 ```
 
 5. Open `visualize_results.ipynb` (Jupyter or VS Code) and run all cells to plot the results.
 
 
+
+## Running a Whole Folder of Transcripts
+
+To run every transcript in `transcripts/` through the whole pipeline, use one command from the repo rooth:
+
+python pipeline/run_all.py
+
+It uses the same folders as the examples, so you don't need to create or rename anything. Put your `.txt` transcripts in `transcripts/` next to the two examples and run the command.
 
 
 ## What Each Step Does
@@ -129,28 +131,3 @@ It also lists possible duplicate findings: findings of two types that cite mostl
 
 
 
-## Running a Whole Folder of Transcripts
-
-To run every transcript in `transcripts/` through the whole pipeline, use one command from the repository root, with the virtual environment active and `.env` set up:
-
-```bash
-python pipeline/run_all.py
-```
-
-It uses the same folders as the examples, so you don't need to create or rename anything. Put your `.txt` transcripts in `transcripts/` next to the two examples and run the command:
-
-| Step | Output |
-|---|---|
-| Each transcript gets a fixed interview ID. The examples are `I01` and `I02`; new transcripts get the next free IDs (`I03`, `I04`, …) in alphabetical order of file name. | `processed_transcripts/interview_ids.tsv` (ID → transcript file) |
-| New transcripts are segmented. | `processed_transcripts/<ID>.json` |
-| Stage 1 (4 API calls per interview) runs for every interview without results. | `stage_1_results/<ID>/pass1.json`, `pass2.json` |
-| All interviews are aggregated. | `stage_1_results/aggregate_data.json`, `aggregate_report.md` |
-| Stage 2 (1 API call) runs on all interviews, if any interview is new. | `stage_2_results/pattern_findings.json`, `.md` |
-
-- **Per-interview results are never overwritten.** Interviews that are already done are skipped. You can add transcripts later and run the same command again: only the new ones are processed. Each transcript keeps its ID, because the segmented file records which transcript it came from.
-- **Aggregation and Stage 2** describe all interviews together, so they are recomputed when an interview is added.
-- **Errors:** if a step fails (e.g. an API error), the command stops. Fix the problem and run it again; it continues where it stopped.
-- **Check first:** `python pipeline/run_all.py --dry-run` shows the interview IDs and every step it would run, without changing anything or calling the API.
-- **Other folders:** use `--transcripts`, `--processed-dir`, `--stage1-dir` and `--stage2-dir`. Other options: `--model`, `--no-stage2`, and `-h` for help.
-
-Your own interviews stay out of git: `.gitignore` excludes every transcript, segmented transcript and Stage 1 folder except the two examples. After a run with your own interviews, the aggregation and Stage 2 files contain your students' quotes, so don't commit `stage_1_results/aggregate_*` or `stage_2_results/`. To plot the results, run `visualize_results.ipynb`; it reads these default folders.
