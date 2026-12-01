@@ -1,0 +1,13 @@
+# Install with:  pip install -r requirements.txt   (Python 3.10 or newer)
+
+# Pipeline (segmentation, Stage 1, aggregation, Stage 2)
+anthropic>=0.109     # Claude API client: citations, prompt caching, streaming, tool use
+pyyaml>=6.0          # reads codebook.yaml
+python-dotenv>=1.0   # loads ANTHROPIC_API_KEY from .env
+
+# visualize_results.ipynb
+matplotlib>=3.10
+networkx>=3.6
+numpy>=2.0
+pandas>=2.2
+ipykernel>=6.0       # runs the notebook in Jupyter or VS Code

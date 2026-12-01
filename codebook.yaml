@@ -1,0 +1,73 @@
+themes:
+  - id: "1"
+    name: "Students' self-efficacy"
+    note: "Grounded in Bandura's (1977) social cognitive theory of self-efficacy. Bandura proposes a person's judgment of their own capability to execute the actions needed to produce a given outcome are built primarily from four sources, of which enactive mastery experience (direct personal experience of succeeding or struggling at a task) is the most influential. This theme captures moments where a student, in describing the lab experiment, reveals such mastery experiences and how they interpreted them."
+    codes:
+      - id: "1.a"
+        name: "Problem-solving experience"
+        description: >
+          Code any instance where the student describes encountering a specific difficulty, obstacle, or unfamiliar task during the experiment, and how they engaged with, worked through, or resolved it (successfully or not). Includes explicit mentions of struggle, uncertainty, confusion, or of learning to do something new procedurally.
+        motivation: >
+          How a student narrates overcoming (or failing to overcome) a challenge is diagnostic of how the experience shaped their perceived competence.
+
+  - id: "2"
+    name: "Student Identity"
+    note: "Identity is not a fixed trait but is negotiated through participation in the practices, tools, discourse, and social configurations of a domain. Becoming a member of a community is by doing what its members do (legitimate peripheral participation). Identifying with a role (scientist, theorist, experimentalist) reflects both a competence judgment and a personal valuing of that role."
+    codes:
+      - id: "2.a"
+        name: "Scientist identity"
+        description: >
+          Code statements where the student positions themselves as a scientist or researcher during the experiment, or frames the activity as matching professional practice. When student feels like a reasercher, not someone following protocol.
+        motivation: >
+          Tests whether use of research-grade equipment and realistic procedures fosters student identification with the professional/disciplinary community.
+      - id: "2.b"
+        name: "Theorist identity"
+        description: >
+          The student says they have a preference for, or are usually better
+          at, theoretical physics or theory in general. This could also be by
+          mentioning them preferring to solve equations or attending lectures.
+        motivation: >
+          Reflects the subjective task value component and notion that a learner can identify more strongly with one sub-community (theory) than another (experimental lab work).
+      - id: "2.c"
+        name: "Experimentalist identity"
+        description: >
+          The student says they have a preference for or are usually better at
+          experimental physics or experiments/practical work in general. This
+          could also be by mentioning them preferring to work with their hands
+          or doing laboratory work.
+        motivation: >
+          Would give a view of how many students identify themselves as
+          experimentalists and think of mentioning it, when talking about the
+          experiment. Could be compared to the student's expected difficulty
+          and their engagement and learning outcome.
+
+  - id: "3"
+    name: "Apparent takeaway of students"
+    note: "Grounded in Expectancy-Value Theory of Achievement Motivation, which explains engagement and persistence as a joint function of expectancy of success (competence/ability beliefs) and subjective task value (intrinsic/interest value, attainment value, utility value, cost)."
+    codes:
+      - id: "3.a"
+        name: "Laboratory equipment"
+        description: >
+          Code any mention, in any context, of the physical laboratory equipment used during the experiment.
+        motivation: >
+          Would give a view of how students perceive the high-level equipment and how does it add to their experience. 
+
+      - id: "3.b"
+        name: "Positive learning experience"
+        description: >
+          Code statements where the student says they learned something or became more capable at something as a result of doing the experiment.
+        motivation: >
+          Would give a view of how many students experienced a positive learning outcome.
+      - id: "3.c"
+        name: "Enjoyment/ Engagement"
+        description: >
+          Code instances where the student uses affective/evaluative language (e.g., "nice", "fun", "interesting") to describe their experience in the lab.
+        motivation: >
+          Would give a view of how engaged the students were, and how they were feeling during the lab.
+      - id: "3.d"
+        name: "Perceived usefulness"
+        description: >
+          Code instances where the student says they got something concrete out of doing the lab in relation to future goals — e.g., future coursework, thesis work, exams, or career direction.
+        motivation: >
+          Would give a view of how much the students feel like they get out
+          of the experiment, and how it relates to their peronal paths. 

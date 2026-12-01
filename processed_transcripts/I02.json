@@ -1,0 +1,301 @@
+{
+  "interview_id": "I02",
+  "source_transcript": "example_qmemory_masters.txt",
+  "turns": [
+    {
+      "turn_id": "I02-T001",
+      "speaker": "Interviewer",
+      "text": "Okay, I think we can start. Then, as I said, I'll start with your names. They're not going to be used for identification or anything, but just for the sake of the recording and processing. They're recording. Yeah. So my name is Interviewer."
+    },
+    {
+      "turn_id": "I02-T002",
+      "speaker": "Student 1",
+      "text": "I'm Student 1."
+    },
+    {
+      "turn_id": "I02-T003",
+      "speaker": "Student 2",
+      "text": "I'm Student 2"
+    },
+    {
+      "turn_id": "I02-T004",
+      "speaker": "Student 3",
+      "text": "I'm Student 3"
+    },
+    {
+      "turn_id": "I02-T005",
+      "speaker": "Student 4",
+      "text": "I'm Student 4"
+    },
+    {
+      "turn_id": "I02-T006",
+      "speaker": "Interviewer",
+      "text": "Okay, thanks for the time again. Could you guys maybe first describe a little bit what you did today for someone who wasn't here at the labs?"
+    },
+    {
+      "turn_id": "I02-T007",
+      "speaker": "Student 2",
+      "text": "We did a memory experiment. To see how you can store a qubit for some time."
+    },
+    {
+      "turn_id": "I02-T008",
+      "speaker": "Student 1",
+      "text": "From a light beam."
+    },
+    {
+      "turn_id": "I02-T009",
+      "speaker": "Interviewer",
+      "text": "Okay, were there any overall thoughts or challenges you have about the full lab?"
+    },
+    {
+      "turn_id": "I02-T010",
+      "speaker": "Student 1",
+      "text": "Yes, I thought it was very technical."
+    },
+    {
+      "turn_id": "I02-T011",
+      "speaker": "Interviewer",
+      "text": "Very technical?"
+    },
+    {
+      "turn_id": "I02-T012",
+      "speaker": "Student 1",
+      "text": "Compared to the other one, especially."
+    },
+    {
+      "turn_id": "I02-T013",
+      "speaker": "Student 2",
+      "text": "I don't know. Student 3, I say something."
+    },
+    {
+      "turn_id": "I02-T014",
+      "speaker": "Student 3",
+      "text": "I don't know."
+    },
+    {
+      "turn_id": "I02-T015",
+      "speaker": "Interviewer",
+      "text": "Technical you said?"
+    },
+    {
+      "turn_id": "I02-T016",
+      "speaker": "Student 3",
+      "text": "No, I think it was fun and I think. Lots of the theory sort of spans over a lot of what we've done in the classes and in the exercise classes, not just like now, but throughout the whole course. So it contains a lot of the different aspects that we've been going through. So in that respect, it's been a very relevant lab exercise."
+    },
+    {
+      "turn_id": "I02-T017",
+      "speaker": "Student 1",
+      "text": "But I think the technical part takes up a lot of time and energy. At least I uses on this lab, so I mean, yes, that was a little bit about the theory, but also a lot about just understanding the setup and what to do with memory."
+    },
+    {
+      "turn_id": "I02-T018",
+      "speaker": "Interviewer",
+      "text": "But was it technical in the sense that you guys could connect it with theory from the lectures?"
+    },
+    {
+      "turn_id": "I02-T019",
+      "speaker": "Student 1",
+      "text": "Some of it, but some of it is not connected to theory from the lectures because it's just how the machine works or how the setup is, because we don't do that in the lectures."
+    },
+    {
+      "turn_id": "I02-T020",
+      "speaker": "Interviewer",
+      "text": "Did you guys, what did you do when you didn't know something?"
+    },
+    {
+      "turn_id": "I02-T021",
+      "speaker": "Student 3",
+      "text": "We would ask and get help from the TA, I don't remember their name."
+    },
+    {
+      "turn_id": "I02-T022",
+      "speaker": "Student 1",
+      "text": "We were not allowed to ask questions for some time for all of their tasks, which makes sense. But I mean, I don't know if it makes sense because we don't necessarily know anything about the experimental setup. It's not everyone who does that."
+    },
+    {
+      "turn_id": "I02-T023",
+      "speaker": "Student 3",
+      "text": "It's really hard to understand the experiments and setup the 1st 20 minutes."
+    },
+    {
+      "turn_id": "I02-T024",
+      "speaker": "Student 1",
+      "text": "Yeah, and it's been a long time since you've been in the lab."
+    },
+    {
+      "turn_id": "I02-T025",
+      "speaker": "Interviewer",
+      "text": "It's a big chunk to take in."
+    },
+    {
+      "turn_id": "I02-T026",
+      "speaker": "Student 3",
+      "text": "And just figuring out the oscilloscope, even though we've been working with it a lot early on, but like it's hard to figure out, so that takes some time as well, of course."
+    },
+    {
+      "turn_id": "I02-T027",
+      "speaker": "Interviewer",
+      "text": "But did you guys have a feeling you could play around a little bit? Like, as in you see the machine, could you try things out?"
+    },
+    {
+      "turn_id": "I02-T028",
+      "speaker": "Student 3",
+      "text": "Yeah, but also sort of limited, actually. We didn't have a lot of things we could adjust on. Also, I don't didn't know what anything did, so. No, I think it was like our knowledge on the subject was sort of limited, which would limit our ability to adjust on different things."
+    },
+    {
+      "turn_id": "I02-T029",
+      "speaker": "Interviewer",
+      "text": "Is there anything that would help you guys? I'm just looking for what could make understanding this easier for you."
+    },
+    {
+      "turn_id": "I02-T030",
+      "speaker": "Student 1",
+      "text": "Yes, like a similar way as the previous lab. It's like a big screen and it was very easy. And also we could get something to read before."
+    },
+    {
+      "turn_id": "I02-T031",
+      "speaker": "Interviewer",
+      "text": "So a little bit preparation of the setup beforehand for you guys to actually understand?"
+    },
+    {
+      "turn_id": "I02-T032",
+      "speaker": "Student 3",
+      "text": "Yeah."
+    },
+    {
+      "turn_id": "I02-T033",
+      "speaker": "Interviewer",
+      "text": "Okay. If you guys would have like, let's say another hour or two here. Is there something you would want to do? Just out of curiosity or interest."
+    },
+    {
+      "turn_id": "I02-T034",
+      "speaker": "Student 3",
+      "text": "We talked about varying in parameters that we didn't do right? We probably would have done that. What was it again? I don't remember."
+    },
+    {
+      "turn_id": "I02-T035",
+      "speaker": "Student 2",
+      "text": "Voltage. [agreement]"
+    },
+    {
+      "turn_id": "I02-T036",
+      "speaker": "Student 3",
+      "text": "Voltage. Over. F*** it. Yeah. Something. That's probably what we would've done. And then we probably have worked more with the data, which I guess..."
+    },
+    {
+      "turn_id": "I02-T037",
+      "speaker": "Interviewer",
+      "text": "Okay, but nothing grabbed your attention? That'd be interesting to see."
+    },
+    {
+      "turn_id": "I02-T038",
+      "speaker": "Student 2",
+      "text": "And I don't think I know enough about it to know what's interesting."
+    },
+    {
+      "turn_id": "I02-T039",
+      "speaker": "Student 3",
+      "text": "Yeah. No, exactly. That's also how I feel. Like I'm not skilled enough to actually know what to do and not to do or to put your finger on: Ah! that's interesting. I'd like to explore that even more because..."
+    },
+    {
+      "turn_id": "I02-T040",
+      "speaker": "Interviewer",
+      "text": "So it was due to the lack of understanding that kept you from getting into the game here? Okay, I can understand that. Let me see if there's anything specific... Oh, was this something you really disliked? Or like any... Anything you would say, please improve this next time, besides the more material beforehand."
+    },
+    {
+      "turn_id": "I02-T041",
+      "speaker": "Student 3",
+      "text": "If there was a specific thing we disliked?"
+    },
+    {
+      "turn_id": "I02-T042",
+      "speaker": "Interviewer",
+      "text": "Yeah."
+    },
+    {
+      "turn_id": "I02-T043",
+      "speaker": "Student 3",
+      "text": "Well, of course, it's always a little boring in the end when we've gotten everything figured out and we just have to take data and, you know, do measurements over and over again. That's, you know, always that's just waiting time, basically. Of course, we could have spent that time more productively doing other things that we didn't today, and that's how it usually goes when we're in the lab, I guess."
+    },
+    {
+      "turn_id": "I02-T044",
+      "speaker": "Interviewer",
+      "text": "Are you guys physicists without the approximate backgrounds?"
+    },
+    {
+      "turn_id": "I02-T045",
+      "speaker": "Student 2",
+      "text": "Yeah."
+    },
+    {
+      "turn_id": "I02-T046",
+      "speaker": "Interviewer",
+      "text": "Okay. Was it useful at least to come into a lab, like after this course? Did you find anything that you learned in this lab that you can apply later for stuff you want to do?"
+    },
+    {
+      "turn_id": "I02-T047",
+      "speaker": "Student 3",
+      "text": "I don't know. That's hard to say."
+    },
+    {
+      "turn_id": "I02-T048",
+      "speaker": "Student 2",
+      "text": "I think I understand the lecture material a little bit better. So, that way it helps, but I'm more from a theoretical physics background, so of course lab never really was my thing."
+    },
+    {
+      "turn_id": "I02-T049",
+      "speaker": "Student 3",
+      "text": "So, no, I'm sure it benefits in a different number of ways. It's just hard to put a finger exactly where and how, but that's usually something you will be able to answer that question later on, because then you're like: Ah, actually, that's what we did in lab, and so you can't really just have the lab, know exactly what's relevant and what to take from here and so on, I think… [unsure]"
+    },
+    {
+      "turn_id": "I02-T050",
+      "speaker": "Interviewer",
+      "text": "But as I see you're more of a theoretical physicist."
+    },
+    {
+      "turn_id": "I02-T051",
+      "speaker": "Student 1",
+      "text": "[inaudible] But I don't know. I think it's difficult to, so I mean it's been a long time since I've been in the lab and I think it's difficult to come into a lab and we have an overview of everything and it just it takes more time and it's confusing and when you're 4 people it's even more confusing and yeah."
+    },
+    {
+      "turn_id": "I02-T052",
+      "speaker": "Student 1",
+      "text": "But of course it's really like a nice thing about this lab is that we have one TA for one group, so of course also. We've never gotten to do that before, having a sort of a private lecture."
+    },
+    {
+      "turn_id": "I02-T053",
+      "speaker": "Interviewer",
+      "text": "Private lecture. I see, I see. But just if I can catch you with the confusing, you know what do you mean? The theory? What exactly would you like to do?"
+    },
+    {
+      "turn_id": "I02-T054",
+      "speaker": "Student 1",
+      "text": "The machines and the setup, the technical stuff, it takes more time to get used to and to be comfortable with. For me, at least, it's like, and it's always been like that in all that's that that's like a big barrier, and you can't really, you don't pass it every three hours. I just don't like the short labs."
+    },
+    {
+      "turn_id": "I02-T055",
+      "speaker": "Interviewer",
+      "text": "So the barrier was the fact that it was too many technicalities, in a sense that it was hard to play around and focus on what you're interested in?"
+    },
+    {
+      "turn_id": "I02-T056",
+      "speaker": "Student 1",
+      "text": "And know what you're interested in."
+    },
+    {
+      "turn_id": "I02-T057",
+      "speaker": "Interviewer",
+      "text": "Of course you need to understand. Okay, I think that is most for my part. Thank you once again for your time and all of the answers."
+    },
+    {
+      "turn_id": "I02-T058",
+      "speaker": "Student 3",
+      "text": "Yes, thank you."
+    },
+    {
+      "turn_id": "I02-T059",
+      "speaker": "Interviewer",
+      "text": "Alright."
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "included_interviews": [
+    "I01",
+    "I02"
+  ],
+  "excluded_interviews": {},
+  "integrity": {
+    "I01": {
+      "errors": [],
+      "warnings": [],
+      "pass1_calls": [
+        {
+          "theme_id": "1",
+          "stop_reason": "end_turn",
+          "quote_count": 7
+        },
+        {
+          "theme_id": "2",
+          "stop_reason": "end_turn",
+          "quote_count": 0
+        },
+        {
+          "theme_id": "3",
+          "stop_reason": "end_turn",
+          "quote_count": 10
+        }
+      ],
+      "pass2_stop_reason": "tool_use",
+      "n_pass1_quotes": 17,
+      "n_interpretations": 17,
+      "n_students": 3
+    },
+    "I02": {
+      "errors": [],
+      "warnings": [],
+      "pass1_calls": [
+        {
+          "theme_id": "1",
+          "stop_reason": "end_turn",
+          "quote_count": 8
+        },
+        {
+          "theme_id": "2",
+          "stop_reason": "end_turn",
+          "quote_count": 1
+        },
+        {
+          "theme_id": "3",
+          "stop_reason": "end_turn",
+          "quote_count": 11
+        }
+      ],
+      "pass2_stop_reason": "tool_use",
+      "n_pass1_quotes": 20,
+      "n_interpretations": 20,
+      "n_students": 4
+    }
+  },
+  "code_interview_matrix": {
+    "1.a": {
+      "I01": 7,
+      "I02": 8
+    },
+    "2.a": {
+      "I01": 0,
+      "I02": 0
+    },
+    "2.b": {
+      "I01": 0,
+      "I02": 1
+    },
+    "2.c": {
+      "I01": 0,
+      "I02": 0
+    },
+    "3.a": {
+      "I01": 5,
+      "I02": 5
+    },
+    "3.b": {
+      "I01": 2,
+      "I02": 1
+    },
+    "3.c": {
+      "I01": 3,
+      "I02": 3
+    },
+    "3.d": {
+      "I01": 0,
+      "I02": 2
+    }
+  },
+  "theme_coverage": {
+    "1": {
+      "coded_quotes": 15,
+      "unique_quotes": 15,
+      "interviews_with_quotes": [
+        "I01",
+        "I02"
+      ],
+      "codes_with_quotes": 1,
+      "codes_in_theme": 1
+    },
+    "2": {
+      "coded_quotes": 1,
+      "unique_quotes": 1,
+      "interviews_with_quotes": [
+        "I02"
+      ],
+      "codes_with_quotes": 1,
+      "codes_in_theme": 3
+    },
+    "3": {
+      "coded_quotes": 21,
+      "unique_quotes": 20,
+      "interviews_with_quotes": [
+        "I01",
+        "I02"
+      ],
+      "codes_with_quotes": 4,
+      "codes_in_theme": 4
+    }
+  },
+  "duplicate_citations_by_pair": [
+    {
+      "code_pair": [
+        "1.a",
+        "3.a"
+      ],
+      "co_occurrence_count": 7,
+      "same_theme": false,
+      "quote_ids": [
+        [
+          "I01-Q002",
+          "I01-Q008"
+        ],
+        [
+          "I01-Q003",
+          "I01-Q011"
+        ],
+        [
+          "I01-Q007",
+          "I01-Q012"
+        ],
+        [
+          "I02-Q001",
+          "I02-Q010"
+        ],
+        [
+          "I02-Q005",
+          "I02-Q012"
+        ],
+        [
+          "I02-Q006",
+          "I02-Q013"
+        ],
+        [
+          "I02-Q008",
+          "I02-Q014"
+        ]
+      ]
+    },
+    {
+      "code_pair": [
+        "1.a",
+        "3.b"
+      ],
+      "co_occurrence_count": 1,
+      "same_theme": false,
+      "quote_ids": [
+        [
+          "I01-Q004",
+          "I01-Q013"
+        ]
+      ]
+    },
+    {
+      "code_pair": [
+        "2.b",
+        "3.b"
+      ],
+      "co_occurrence_count": 1,
+      "same_theme": false,
+      "quote_ids": [
+        [
+          "I02-Q009",
+          "I02-Q015",
+          "I02-Q019"
+        ]
+      ]
+    },
+    {
+      "code_pair": [
+        "2.b",
+        "3.d"
+      ],
+      "co_occurrence_count": 1,
+      "same_theme": false,
+      "quote_ids": [
+        [
+          "I02-Q009",
+          "I02-Q015",
+          "I02-Q019"
+        ]
+      ]
+    },
+    {
+      "code_pair": [
+        "3.b",
+        "3.d"
+      ],
+      "co_occurrence_count": 1,
+      "same_theme": true,
+      "quote_ids": [
+        [
+          "I02-Q009",
+          "I02-Q015",
+          "I02-Q019"
+        ]
+      ]
+    }
+  ],
+  "theme_co_occurrence": [
+    {
+      "theme_pair": [
+        "1",
+        "3"
+      ],
+      "co_occurrence_count": 8
+    },
+    {
+      "theme_pair": [
+        "2",
+        "3"
+      ],
+      "co_occurrence_count": 1
+    }
+  ],
+  "within_interview_duplicates": {
+    "I01": [
+      {
+        "text": "Student 1: I mean, it's using instruments I personally haven't used before. So getting used to using the new polarizers and working with lasers. Also making sure that, I mean, it's safe has been what'",
+        "full_text": "Student 1: I mean, it's using instruments I personally haven't used before. So getting used to using the new polarizers and working with lasers. Also making sure that, I mean, it's safe has been what's filled up most of my mind at least. ",
+        "codes": [
+          "1.a",
+          "3.a"
+        ],
+        "quote_ids": [
+          "I01-Q002",
+          "I01-Q008"
+        ],
+        "count": 2
+      },
+      {
+        "text": "Student 3: Not like high, but like more like components that are dedicated for this sort of experiment, like the beam splitter or the more accurate degree polarizers. Even though I didn't, the problem",
+        "full_text": "Student 3: Not like high, but like more like components that are dedicated for this sort of experiment, like the beam splitter or the more accurate degree polarizers. Even though I didn't, the problem with the polarizers not being fully calibrated was a bit confusing at start. So it could be good to have some better knowledge on that beforehand, at least to find a way to actually calibrate them properly. ",
+        "codes": [
+          "1.a",
+          "3.a"
+        ],
+        "quote_ids": [
+          "I01-Q003",
+          "I01-Q011"
+        ],
+        "count": 2
+      },
+      {
+        "text": "Student 1: I mean, I think the prelab kind of like, it feels like it expects you to actually know what's going on, I think. I feel like I didn't really get surprised by anything in this lab right here",
+        "full_text": "Student 1: I mean, I think the prelab kind of like, it feels like it expects you to actually know what's going on, I think. I feel like I didn't really get surprised by anything in this lab right here because the prelab was so like extensive. But on the other hand, it like feels really nice to actually like know what you're doing and what can we expect when we do this and actually see it happen and try to troubleshoot it when it's not what we just learned should happen? ",
+        "codes": [
+          "1.a",
+          "3.b"
+        ],
+        "quote_ids": [
+          "I01-Q004",
+          "I01-Q013"
+        ],
+        "count": 2
+      },
+      {
+        "text": "Student 2: Yes, it did. When we got up to this table, it was much easier. But I think the polarization was still difficult to get right because we had to use these other polarizers to make them, you k",
+        "full_text": "Student 2: Yes, it did. When we got up to this table, it was much easier. But I think the polarization was still difficult to get right because we had to use these other polarizers to make them, you know, talk together. So I think it would be nice for the future to have the polarizers be aligned well so that if you're, for example, at 0 degrees, it means it's X-polarized. if it's at 90 degrees, it would be bipolarizing. That would make the experiment much easier. Also because it was not something that was very much focused on in the pre-lab. It was sort of very conceptual with 0 and 90 degrees. But even though that was like the entire problem of our session. So I think it would be, I think, easier for us if the polarizers worked from the beginning. ",
+        "codes": [
+          "1.a",
+          "3.a"
+        ],
+        "quote_ids": [
+          "I01-Q007",
+          "I01-Q012"
+        ],
+        "count": 2
+      }
+    ],
+    "I02": [
+      {
+        "text": "Student 1: But I think the technical part takes up a lot of time and energy. At least I uses on this lab, so I mean, yes, that was a little bit about the theory, but also a lot about just understandin",
+        "full_text": "Student 1: But I think the technical part takes up a lot of time and energy. At least I uses on this lab, so I mean, yes, that was a little bit about the theory, but also a lot about just understanding the setup and what to do with memory. ",
+        "codes": [
+          "1.a",
+          "3.a"
+        ],
+        "quote_ids": [
+          "I02-Q001",
+          "I02-Q010"
+        ],
+        "count": 2
+      },
+      {
+        "text": "Student 3: And just figuring out the oscilloscope, even though we've been working with it a lot early on, but like it's hard to figure out, so that takes some time as well, of course.",
+        "full_text": "Student 3: And just figuring out the oscilloscope, even though we've been working with it a lot early on, but like it's hard to figure out, so that takes some time as well, of course. ",
+        "codes": [
+          "1.a",
+          "3.a"
+        ],
+        "quote_ids": [
+          "I02-Q005",
+          "I02-Q012"
+        ],
+        "count": 2
+      },
+      {
+        "text": "Student 3: Yeah, but also sort of limited, actually. We didn't have a lot of things we could adjust on. Also, I don't didn't know what anything did, so. No, I think it was like our knowledge on the su",
+        "full_text": "Student 3: Yeah, but also sort of limited, actually. We didn't have a lot of things we could adjust on. Also, I don't didn't know what anything did, so. No, I think it was like our knowledge on the subject was sort of limited, which would limit our ability to adjust on different things. ",
+        "codes": [
+          "1.a",
+          "3.a"
+        ],
+        "quote_ids": [
+          "I02-Q006",
+          "I02-Q013"
+        ],
+        "count": 2
+      },
+      {
+        "text": "Student 1: The machines and the setup, the technical stuff, it takes more time to get used to and to be comfortable with. For me, at least, it's like, and it's always been like that in all that's that",
+        "full_text": "Student 1: The machines and the setup, the technical stuff, it takes more time to get used to and to be comfortable with. For me, at least, it's like, and it's always been like that in all that's that that's like a big barrier, and you can't really, you don't pass it every three hours. I just don't like the short labs. ",
+        "codes": [
+          "1.a",
+          "3.a"
+        ],
+        "quote_ids": [
+          "I02-Q008",
+          "I02-Q014"
+        ],
+        "count": 2
+      },
+      {
+        "text": "Student 2: I think I understand the lecture material a little bit better. So, that way it helps, but I'm more from a theoretical physics background, so of course lab never really was my thing.",
+        "full_text": "Student 2: I think I understand the lecture material a little bit better. So, that way it helps, but I'm more from a theoretical physics background, so of course lab never really was my thing. ",
+        "codes": [
+          "2.b",
+          "3.b",
+          "3.d"
+        ],
+        "quote_ids": [
+          "I02-Q009",
+          "I02-Q015",
+          "I02-Q019"
+        ],
+        "count": 3
+      }
+    ]
+  },
+  "cross_interview_duplicates": [],
+  "cross_theme_quotes_per_interview": {
+    "I01": 4,
+    "I02": 5
+  },
+  "interview_stats": {
+    "I01": {
+      "total_quotes": 17,
+      "unique_quotes": 13,
+      "num_distinct_codes": 4,
+      "total_codes_in_codebook": 8,
+      "n_students": 3
+    },
+    "I02": {
+      "total_quotes": 20,
+      "unique_quotes": 14,
+      "num_distinct_codes": 6,
+      "total_codes_in_codebook": 8,
+      "n_students": 4
+    }
+  },
+  "zero_quote_codes": [
+    "2.a",
+    "2.c"
+  ]
+}

@@ -1,0 +1,98 @@
+20260226 Kvant1 lab, Student 1: male, Student 2: male, Student 3: male
+level: bachelors
+
+Interviewer
+Thank you so much. So you just experienced this Mach Zehnder interferometer exercise. Can I ask one of you to just explain to me what you just experienced?
+
+Student 1
+Yeah, I mean we came to do the quantum eraser lab and I mean, we experienced that getting the interference was very difficult for us, but I mean, I think we managed to actually get it to interfere and just be a dot.
+
+Interviewer
+All right, so you said it was difficult. Can I ask you to put some more words on what was difficult?
+
+Student 1
+I mean, it's using instruments I personally haven't used before. So getting used to using the new polarizers and working with lasers. Also making sure that, I mean, it's safe has been what's filled up most of my mind at least.
+
+Interviewer
+All right. So was it something that, was it, were you worried?
+
+Student 1
+No, I don't think I was worried, but I think I was very aware not to do any of the things we talked about in the safety like wrong.
+
+Interviewer
+Yeah. How about you? Was it also new for you and was it something that you made you somehow more cautious or aware than usually?
+
+Student 2
+I worked in an optical lab as a student operator in an engineering company, so I'm pretty used to working with lasers, so I don't feel that I probably don't have that much awareness of it because I'm used to it.
+
+Interviewer
+How about you?
+
+Student 3
+I'm not aware of it, but it's not like, as long as I just remember to have some common sense, I suppose, about it.
+
+Interviewer
+And was working with, so you're more almost an expert here with I would say, but how about you? Was it also a new experience for you to work with this kind of optical equipment?
+
+Student 3
+I've worked with some optical equipment before. I mean, this is more high-tech, but I've worked with the lasers before, so it's not, I know that my general way around how to handle them.
+
+Interviewer
+So I'm getting a bit curious about what part of this you consider as high-tech. Because I don't know what you experienced before.
+
+Student 3
+Not like high, but like more like components that are dedicated for this sort of experiment, like the beam splitter or the more accurate degree polarizers. Even though I didn't, the problem with the polarizers not being fully calibrated was a bit confusing at start. So it could be good to have some better knowledge on that beforehand, at least to find a way to actually calibrate them properly.
+
+Interviewer
+So did you do the pre-lab exercise before? How did you experience the connection between the prelab and the experiment?
+
+Student 1
+I mean, I think the prelab kind of like, it feels like it expects you to actually know what's going on, I think. I feel like I didn't really get surprised by anything in this lab right here because the prelab was so like extensive. But on the other hand, it like feels really nice to actually like know what you're doing and what can we expect when we do this and actually see it happen and try to troubleshoot it when it's not what we just learned should happen?
+
+Interviewer
+And this lack of surprise, how did you, what do you think about that?
+
+Student 1
+I mean, I think like how I understand it afterwards, I think is like elevated a bit. I feel like I had a better understanding going out of a lab like this than one where it's not so extensive of a prelab. All right.
+
+Interviewer
+Allow me to go back to some of the things that you said in the beginning about the alignment or the interference was difficult to achieve. So do I understand it correctly? There were no fringes in the beginning?
+
+Student 1
+There were no what?
+
+Interviewer
+No interference patterns in the beginning.
+
+Student 1
+So we started with an interference pattern and then without any article filters it kind of disappeared and it didn't really come back.
+
+Student 3
+We still don't understand why that happened, so we swapped to this setup instead.
+
+Interviewer
+So my guess is that somehow some alignment was involuntarily, unintentionally changed and that might change this. So that happens. But did it work after switching the experiment?
+
+Student 2
+Yes, it did. When we got up to this table, it was much easier. But I think the polarization was still difficult to get right because we had to use these other polarizers to make them, you know, talk together. So I think it would be nice for the future to have the polarizers be aligned well so that if you're, for example, at 0 degrees, it means it's X-polarized. if it's at 90 degrees, it would be bipolarizing. That would make the experiment much easier. Also because it was not something that was very much focused on in the pre-lab. It was sort of very conceptual with 0 and 90 degrees. But even though that was like the entire problem of our session. So I think it would be, I think, easier for us if the polarizers worked from the beginning.
+
+Interviewer
+All right. So maybe one last thing is that I don't know you, so I don't know what kind of interest you have and what kind of specialization you are aiming for. But this experiment, how does it relate to what you want to study further on?
+
+Student 1
+I mean, now I don't know how much further on it is, but it really feels like a quantum experiment. So like I was kind of curious, like personally I haven't really looked into quantum before the quantum course. So it feels like very great to actually see now it's quantum, now it's not, right? Where the lab for quantum we did before this, it just like felt like something that was just there to be there.
+
+Interviewer
+I'm sorry, as I said, it was my last question, but that makes me curious. So, what, so it's the photoelectric effect you were mentioning the first time? So, what, why did you experience these two things differently?
+
+Student 1
+I mean, maybe it's because here it's visual, right? It's with lasers you can actually see what is happening, where the photoelectric effect, it's like, I mean, you can maybe say it's just another number you're measuring, right? And you do some theory behind it and you find out your results where here you're like, either you actually get interference or not.
+
+Interviewer
+Yeah. So you mentioned all the numbers. So this experiment is super conceptual and qualitative in nature. And how did you experience that? I suppose it's different at least from the previous experiment.
+
+Student 2
+I thought it was nice because it's, at least in the lectures, it's very much about math and linear algebra. And here it was more conceptual, so I think it works nice together to have a very conceptual lab and then a very theoretical and mathematical lectures.
+
+Interviewer
+Super. Thank you so much. I disturbed you, so I will stop here. But thank you. It's really valuable for us and we take your input very seriously for our work. So thank you.

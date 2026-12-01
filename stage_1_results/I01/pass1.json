@@ -1,0 +1,238 @@
+{
+  "interview_id": "I01",
+  "model": "claude-sonnet-5",
+  "student_speakers": [
+    "Student 1",
+    "Student 2",
+    "Student 3"
+  ],
+  "api_calls": [
+    {
+      "theme_id": "1",
+      "stop_reason": "end_turn",
+      "quote_count": 7
+    },
+    {
+      "theme_id": "2",
+      "stop_reason": "end_turn",
+      "quote_count": 0
+    },
+    {
+      "theme_id": "3",
+      "stop_reason": "end_turn",
+      "quote_count": 10
+    }
+  ],
+  "quotes": [
+    {
+      "theme_id": "1",
+      "code": "1.a",
+      "cited_text": "Student 1: Yeah, I mean we came to do the quantum eraser lab and I mean, we experienced that getting the interference was very difficult for us, but I mean, I think we managed to actually get it to interfere and just be a dot. ",
+      "turn_ids": [
+        "I01-T002"
+      ],
+      "speakers": [
+        "Student 1"
+      ],
+      "quote_id": "I01-Q001"
+    },
+    {
+      "theme_id": "1",
+      "code": "1.a",
+      "cited_text": "Student 1: I mean, it's using instruments I personally haven't used before. So getting used to using the new polarizers and working with lasers. Also making sure that, I mean, it's safe has been what's filled up most of my mind at least. ",
+      "turn_ids": [
+        "I01-T004"
+      ],
+      "speakers": [
+        "Student 1"
+      ],
+      "quote_id": "I01-Q002"
+    },
+    {
+      "theme_id": "1",
+      "code": "1.a",
+      "cited_text": "Student 3: Not like high, but like more like components that are dedicated for this sort of experiment, like the beam splitter or the more accurate degree polarizers. Even though I didn't, the problem with the polarizers not being fully calibrated was a bit confusing at start. So it could be good to have some better knowledge on that beforehand, at least to find a way to actually calibrate them properly. ",
+      "turn_ids": [
+        "I01-T014"
+      ],
+      "speakers": [
+        "Student 3"
+      ],
+      "quote_id": "I01-Q003"
+    },
+    {
+      "theme_id": "1",
+      "code": "1.a",
+      "cited_text": "Student 1: I mean, I think the prelab kind of like, it feels like it expects you to actually know what's going on, I think. I feel like I didn't really get surprised by anything in this lab right here because the prelab was so like extensive. But on the other hand, it like feels really nice to actually like know what you're doing and what can we expect when we do this and actually see it happen and try to troubleshoot it when it's not what we just learned should happen? ",
+      "turn_ids": [
+        "I01-T016"
+      ],
+      "speakers": [
+        "Student 1"
+      ],
+      "quote_id": "I01-Q004"
+    },
+    {
+      "theme_id": "1",
+      "code": "1.a",
+      "cited_text": "Student 1: So we started with an interference pattern and then without any article filters it kind of disappeared and it didn't really come back. ",
+      "turn_ids": [
+        "I01-T022"
+      ],
+      "speakers": [
+        "Student 1"
+      ],
+      "quote_id": "I01-Q005"
+    },
+    {
+      "theme_id": "1",
+      "code": "1.a",
+      "cited_text": "Student 3: We still don't understand why that happened, so we swapped to this setup instead. ",
+      "turn_ids": [
+        "I01-T023"
+      ],
+      "speakers": [
+        "Student 3"
+      ],
+      "quote_id": "I01-Q006"
+    },
+    {
+      "theme_id": "1",
+      "code": "1.a",
+      "cited_text": "Student 2: Yes, it did. When we got up to this table, it was much easier. But I think the polarization was still difficult to get right because we had to use these other polarizers to make them, you know, talk together. So I think it would be nice for the future to have the polarizers be aligned well so that if you're, for example, at 0 degrees, it means it's X-polarized. if it's at 90 degrees, it would be bipolarizing. That would make the experiment much easier. Also because it was not something that was very much focused on in the pre-lab. It was sort of very conceptual with 0 and 90 degrees. But even though that was like the entire problem of our session. So I think it would be, I think, easier for us if the polarizers worked from the beginning. ",
+      "turn_ids": [
+        "I01-T025"
+      ],
+      "speakers": [
+        "Student 2"
+      ],
+      "quote_id": "I01-Q007"
+    },
+    {
+      "theme_id": "3",
+      "code": "3.a",
+      "cited_text": "Student 1: I mean, it's using instruments I personally haven't used before. So getting used to using the new polarizers and working with lasers. Also making sure that, I mean, it's safe has been what's filled up most of my mind at least. ",
+      "turn_ids": [
+        "I01-T004"
+      ],
+      "speakers": [
+        "Student 1"
+      ],
+      "quote_id": "I01-Q008"
+    },
+    {
+      "theme_id": "3",
+      "code": "3.a",
+      "cited_text": "Student 2: I worked in an optical lab as a student operator in an engineering company, so I'm pretty used to working with lasers, so I don't feel that I probably don't have that much awareness of it because I'm used to it. ",
+      "turn_ids": [
+        "I01-T008"
+      ],
+      "speakers": [
+        "Student 2"
+      ],
+      "quote_id": "I01-Q009"
+    },
+    {
+      "theme_id": "3",
+      "code": "3.a",
+      "cited_text": "Student 3: I've worked with some optical equipment before. I mean, this is more high-tech, but I've worked with the lasers before, so it's not, I know that my general way around how to handle them. ",
+      "turn_ids": [
+        "I01-T012"
+      ],
+      "speakers": [
+        "Student 3"
+      ],
+      "quote_id": "I01-Q010"
+    },
+    {
+      "theme_id": "3",
+      "code": "3.a",
+      "cited_text": "Student 3: Not like high, but like more like components that are dedicated for this sort of experiment, like the beam splitter or the more accurate degree polarizers. Even though I didn't, the problem with the polarizers not being fully calibrated was a bit confusing at start. So it could be good to have some better knowledge on that beforehand, at least to find a way to actually calibrate them properly. ",
+      "turn_ids": [
+        "I01-T014"
+      ],
+      "speakers": [
+        "Student 3"
+      ],
+      "quote_id": "I01-Q011"
+    },
+    {
+      "theme_id": "3",
+      "code": "3.a",
+      "cited_text": "Student 2: Yes, it did. When we got up to this table, it was much easier. But I think the polarization was still difficult to get right because we had to use these other polarizers to make them, you know, talk together. So I think it would be nice for the future to have the polarizers be aligned well so that if you're, for example, at 0 degrees, it means it's X-polarized. if it's at 90 degrees, it would be bipolarizing. That would make the experiment much easier. Also because it was not something that was very much focused on in the pre-lab. It was sort of very conceptual with 0 and 90 degrees. But even though that was like the entire problem of our session. So I think it would be, I think, easier for us if the polarizers worked from the beginning. ",
+      "turn_ids": [
+        "I01-T025"
+      ],
+      "speakers": [
+        "Student 2"
+      ],
+      "quote_id": "I01-Q012"
+    },
+    {
+      "theme_id": "3",
+      "code": "3.b",
+      "cited_text": "Student 1: I mean, I think the prelab kind of like, it feels like it expects you to actually know what's going on, I think. I feel like I didn't really get surprised by anything in this lab right here because the prelab was so like extensive. But on the other hand, it like feels really nice to actually like know what you're doing and what can we expect when we do this and actually see it happen and try to troubleshoot it when it's not what we just learned should happen? ",
+      "turn_ids": [
+        "I01-T016"
+      ],
+      "speakers": [
+        "Student 1"
+      ],
+      "quote_id": "I01-Q013"
+    },
+    {
+      "theme_id": "3",
+      "code": "3.b",
+      "cited_text": "Student 1: I mean, I think like how I understand it afterwards, I think is like elevated a bit. I feel like I had a better understanding going out of a lab like this than one where it's not so extensive of a prelab. All right. ",
+      "turn_ids": [
+        "I01-T018"
+      ],
+      "speakers": [
+        "Student 1"
+      ],
+      "quote_id": "I01-Q014"
+    },
+    {
+      "theme_id": "3",
+      "code": "3.c",
+      "cited_text": "Student 1: I mean, now I don't know how much further on it is, but it really feels like a quantum experiment. So like I was kind of curious, like personally I haven't really looked into quantum before the quantum course. So it feels like very great to actually see now it's quantum, now it's not, right? Where the lab for quantum we did before this, it just like felt like something that was just there to be there. ",
+      "turn_ids": [
+        "I01-T027"
+      ],
+      "speakers": [
+        "Student 1"
+      ],
+      "quote_id": "I01-Q015"
+    },
+    {
+      "theme_id": "3",
+      "code": "3.c",
+      "cited_text": "Student 1: I mean, maybe it's because here it's visual, right? It's with lasers you can actually see what is happening, where the photoelectric effect, it's like, I mean, you can maybe say it's just another number you're measuring, right? And you do some theory behind it and you find out your results where here you're like, either you actually get interference or not. ",
+      "turn_ids": [
+        "I01-T029"
+      ],
+      "speakers": [
+        "Student 1"
+      ],
+      "quote_id": "I01-Q016"
+    },
+    {
+      "theme_id": "3",
+      "code": "3.c",
+      "cited_text": "Student 2: I thought it was nice because it's, at least in the lectures, it's very much about math and linear algebra. And here it was more conceptual, so I think it works nice together to have a very conceptual lab and then a very theoretical and mathematical lectures. ",
+      "turn_ids": [
+        "I01-T031"
+      ],
+      "speakers": [
+        "Student 2"
+      ],
+      "quote_id": "I01-Q017"
+    }
+  ],
+  "codes_with_no_quotes": [
+    "2.a",
+    "2.b",
+    "2.c",
+    "3.d"
+  ]
+}

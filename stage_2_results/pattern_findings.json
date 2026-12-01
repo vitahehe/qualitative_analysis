@@ -1,0 +1,818 @@
+{
+  "model": "claude-sonnet-5",
+  "included_interviews": [
+    "I01",
+    "I02"
+  ],
+  "stop_reason": "tool_use",
+  "findings": [
+    {
+      "finding_type": "alignment",
+      "title": "Equipment unfamiliarity as the dominant source of struggle",
+      "description": "Across both interviews, students in different groups identify specific pieces of equipment (polarizers, lasers, oscilloscope, general setup) as the primary source of difficulty rather than the underlying theory. I01 students struggle with uncalibrated polarizers and new laser/polarizer handling, while I02 students struggle with the oscilloscope and general setup despite prior exposure.",
+      "quote_ids": [
+        "I01-Q002",
+        "I01-Q003",
+        "I01-Q007",
+        "I02-Q001",
+        "I02-Q005",
+        "I02-Q008"
+      ],
+      "confidence": "strong",
+      "quotes": [
+        {
+          "quote_id": "I01-Q002",
+          "interview_id": "I01",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I01-T004"
+          ],
+          "cited_text": "Student 1: I mean, it's using instruments I personally haven't used before. So getting used to using the new polarizers and working with lasers. Also making sure that, I mean, it's safe has been what's filled up most of my mind at least. ",
+          "rationale": "The student explicitly names unfamiliar instruments (polarizers, lasers) as the source of difficulty, which is a direct statement of a problem-solving challenge tied to equipment novelty.",
+          "why_interesting": "It reveals that cognitive load was split between learning new equipment and maintaining safety awareness, suggesting the lab experience was partly about managing unfamiliarity rather than purely conceptual understanding."
+        },
+        {
+          "quote_id": "I01-Q003",
+          "interview_id": "I01",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I01-T014"
+          ],
+          "cited_text": "Student 3: Not like high, but like more like components that are dedicated for this sort of experiment, like the beam splitter or the more accurate degree polarizers. Even though I didn't, the problem with the polarizers not being fully calibrated was a bit confusing at start. So it could be good to have some better knowledge on that beforehand, at least to find a way to actually calibrate them properly. ",
+          "rationale": "The student identifies the uncalibrated polarizers as a specific confusing problem encountered during the experiment, fitting the problem-solving experience code.",
+          "why_interesting": "It highlights how a lack of prior knowledge about calibration created an avoidable point of confusion, showing a gap between preparation and actual lab demands."
+        },
+        {
+          "quote_id": "I01-Q007",
+          "interview_id": "I01",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 2"
+          ],
+          "turn_ids": [
+            "I01-T025"
+          ],
+          "cited_text": "Student 2: Yes, it did. When we got up to this table, it was much easier. But I think the polarization was still difficult to get right because we had to use these other polarizers to make them, you know, talk together. So I think it would be nice for the future to have the polarizers be aligned well so that if you're, for example, at 0 degrees, it means it's X-polarized. if it's at 90 degrees, it would be bipolarizing. That would make the experiment much easier. Also because it was not something that was very much focused on in the pre-lab. It was sort of very conceptual with 0 and 90 degrees. But even though that was like the entire problem of our session. So I think it would be, I think, easier for us if the polarizers worked from the beginning. ",
+          "rationale": "The student narrates a sequence of problem-solving steps (switching tables, adjusting polarizers) and explicitly identifies polarizer alignment as 'the entire problem' of their session, fitting the problem-solving code well.",
+          "why_interesting": "It shows how a single equipment issue (polarizer calibration) dominated the students' troubleshooting experience and was not well prepared for by the prelab's conceptual focus."
+        },
+        {
+          "quote_id": "I02-Q001",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I02-T017"
+          ],
+          "cited_text": "Student 1: But I think the technical part takes up a lot of time and energy. At least I uses on this lab, so I mean, yes, that was a little bit about the theory, but also a lot about just understanding the setup and what to do with memory. ",
+          "rationale": "The student explicitly frames the lab experience as dominated by 'technical' demands—understanding the setup—rather than theory, which reflects a problem-solving challenge of navigating unfamiliar equipment.",
+          "why_interesting": "It shows that for this student, the cognitive/time investment of the lab is perceived as mostly about mastering procedure and setup rather than applying physics concepts."
+        },
+        {
+          "quote_id": "I02-Q005",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I02-T026"
+          ],
+          "cited_text": "Student 3: And just figuring out the oscilloscope, even though we've been working with it a lot early on, but like it's hard to figure out, so that takes some time as well, of course. ",
+          "rationale": "The student identifies the oscilloscope as a specific technical hurdle requiring problem-solving effort despite prior experience with it.",
+          "why_interesting": "It shows that repeated exposure to equipment doesn't guarantee fluency, revealing a persistent skills gap in using lab instruments."
+        },
+        {
+          "quote_id": "I02-Q008",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I02-T054"
+          ],
+          "cited_text": "Student 1: The machines and the setup, the technical stuff, it takes more time to get used to and to be comfortable with. For me, at least, it's like, and it's always been like that in all that's that that's like a big barrier, and you can't really, you don't pass it every three hours. I just don't like the short labs. ",
+          "rationale": "The student explicitly calls the technical/machine aspect a 'big barrier' that takes time to overcome, central to their problem-solving struggle in the lab.",
+          "why_interesting": "It expresses frustration that short lab sessions don't allow enough time to work past the technical barrier, impacting overall learning experience."
+        }
+      ],
+      "codes_involved": [
+        "1.a"
+      ],
+      "themes_involved": [
+        "1"
+      ],
+      "interviews_involved": [
+        "I01",
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "alignment",
+      "title": "Workarounds and help-seeking rather than deep understanding when stuck",
+      "description": "When faced with an unresolved technical problem, students in both interviews describe moving past it via a workaround or external help rather than fully resolving the underlying cause: I01 students swap setups without understanding why interference disappeared, while I02 students rely on TA assistance when they don't know something.",
+      "quote_ids": [
+        "I01-Q006",
+        "I02-Q002"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I01-Q006",
+          "interview_id": "I01",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I01-T023"
+          ],
+          "cited_text": "Student 3: We still don't understand why that happened, so we swapped to this setup instead. ",
+          "rationale": "The student openly admits not understanding why the interference disappeared and describes switching setups as a workaround, which is a clear problem-solving response to an unresolved issue.",
+          "why_interesting": "It highlights that students sometimes solve problems by circumventing them (changing setup) rather than fully understanding the underlying cause, which may leave conceptual gaps."
+        },
+        {
+          "quote_id": "I02-Q002",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I02-T021"
+          ],
+          "cited_text": "Student 3: We would ask and get help from the TA, I don't remember their name. ",
+          "rationale": "The student directly answers the question about what they did when stuck, describing reliance on TA help as their problem-solving strategy.",
+          "why_interesting": "It reveals a dependency model of problem-solving where students default to asking for help rather than troubleshooting independently."
+        }
+      ],
+      "codes_involved": [
+        "1.a"
+      ],
+      "themes_involved": [
+        "1"
+      ],
+      "interviews_involved": [
+        "I01",
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "alignment",
+      "title": "Prior equipment/lab experience reduces perceived difficulty",
+      "description": "In I01, students with prior optical/laser experience (student operator job, previous lab work) report feeling comfortable and unaffected by novelty, suggesting that mastery experience outside the course transfers to reduced anxiety in this specific lab.",
+      "quote_ids": [
+        "I01-Q009",
+        "I01-Q010"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I01-Q009",
+          "interview_id": "I01",
+          "code": "3.a",
+          "theme_id": "3",
+          "speakers": [
+            "Student 2"
+          ],
+          "turn_ids": [
+            "I01-T008"
+          ],
+          "cited_text": "Student 2: I worked in an optical lab as a student operator in an engineering company, so I'm pretty used to working with lasers, so I don't feel that I probably don't have that much awareness of it because I'm used to it. ",
+          "rationale": "The student compares the lab equipment to prior professional experience with lasers, situating their response in terms of equipment familiarity, which fits the laboratory equipment code.",
+          "why_interesting": "It illustrates how prior real-world experience can reduce the novelty and anxiety typically associated with lab equipment, differentiating this student's experience from peers."
+        },
+        {
+          "quote_id": "I01-Q010",
+          "interview_id": "I01",
+          "code": "3.a",
+          "theme_id": "3",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I01-T012"
+          ],
+          "cited_text": "Student 3: I've worked with some optical equipment before. I mean, this is more high-tech, but I've worked with the lasers before, so it's not, I know that my general way around how to handle them. ",
+          "rationale": "The student explicitly discusses prior experience with optical equipment and lasers, framing this lab's equipment as 'more high-tech' but still familiar, which directly matches the laboratory equipment code.",
+          "why_interesting": "It shows a gradation of equipment familiarity among students, with this student feeling comfortable despite some novelty."
+        }
+      ],
+      "codes_involved": [
+        "3.a"
+      ],
+      "themes_involved": [
+        "3"
+      ],
+      "interviews_involved": [
+        "I01"
+      ],
+      "checks": [
+        "quotes come from 1 interview(s), a alignment needs at least 2"
+      ]
+    },
+    {
+      "finding_type": "alignment",
+      "title": "Visual/conceptual labs valued over abstract/mathematical ones",
+      "description": "Students in both interviews express preference for the conceptual, visual, hands-on nature of these labs as a counterbalance to heavy mathematical lecture content: I01 students highlight the visual immediacy of interference versus numerical measurement, and I02's Student 3 notes the lab integrates theory across the whole course in an engaging way.",
+      "quote_ids": [
+        "I01-Q016",
+        "I01-Q017",
+        "I02-Q016"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I01-Q016",
+          "interview_id": "I01",
+          "code": "3.c",
+          "theme_id": "3",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I01-T029"
+          ],
+          "cited_text": "Student 1: I mean, maybe it's because here it's visual, right? It's with lasers you can actually see what is happening, where the photoelectric effect, it's like, I mean, you can maybe say it's just another number you're measuring, right? And you do some theory behind it and you find out your results where here you're like, either you actually get interference or not. ",
+          "rationale": "The student contrasts the visual, direct nature of this lab with the more abstract photoelectric effect lab, expressing greater enjoyment due to visible, immediate feedback, matching the enjoyment/engagement code.",
+          "why_interesting": "It highlights that visual, binary outcomes (interference or not) are experienced as more engaging than numerical measurement tasks, suggesting sensory immediacy enhances motivation."
+        },
+        {
+          "quote_id": "I01-Q017",
+          "interview_id": "I01",
+          "code": "3.c",
+          "theme_id": "3",
+          "speakers": [
+            "Student 2"
+          ],
+          "turn_ids": [
+            "I01-T031"
+          ],
+          "cited_text": "Student 2: I thought it was nice because it's, at least in the lectures, it's very much about math and linear algebra. And here it was more conceptual, so I think it works nice together to have a very conceptual lab and then a very theoretical and mathematical lectures. ",
+          "rationale": "The student expresses appreciation for the conceptual, qualitative nature of the lab as a complement to mathematical lectures, which reflects positive engagement with the lab's design.",
+          "why_interesting": "It shows the student valuing variety in learning modes, finding the conceptual lab a refreshing balance to heavy math-based lecture content."
+        },
+        {
+          "quote_id": "I02-Q016",
+          "interview_id": "I02",
+          "code": "3.c",
+          "theme_id": "3",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I02-T016"
+          ],
+          "cited_text": "Student 3: No, I think it was fun and I think. Lots of the theory sort of spans over a lot of what we've done in the classes and in the exercise classes, not just like now, but throughout the whole course. So it contains a lot of the different aspects that we've been going through. So in that respect, it's been a very relevant lab exercise. ",
+          "rationale": "The student says the lab 'was fun' and connects it meaningfully to course content, indicating engagement and enjoyment.",
+          "why_interesting": "It shows enthusiasm and a sense of relevance, contrasting with other students' more technical/frustration-focused comments."
+        }
+      ],
+      "codes_involved": [
+        "3.c"
+      ],
+      "themes_involved": [
+        "3"
+      ],
+      "interviews_involved": [
+        "I01",
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "tension",
+      "title": "Prelab preparation: predictability vs. lack of readiness",
+      "description": "I01's Student 1 feels the extensive prelab removed surprise but still enabled structured troubleshooting and elevated post-lab understanding, framing thorough preparation positively. In contrast, I02 students (Student 1, Student 3) describe feeling unprepared and confused in the first 20 minutes and resent being restricted from asking questions despite lacking experimental background, suggesting prelab/preparation did not adequately equip them for the technical challenge.",
+      "quote_ids": [
+        "I01-Q004",
+        "I02-Q003",
+        "I02-Q004"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I01-Q004",
+          "interview_id": "I01",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I01-T016"
+          ],
+          "cited_text": "Student 1: I mean, I think the prelab kind of like, it feels like it expects you to actually know what's going on, I think. I feel like I didn't really get surprised by anything in this lab right here because the prelab was so like extensive. But on the other hand, it like feels really nice to actually like know what you're doing and what can we expect when we do this and actually see it happen and try to troubleshoot it when it's not what we just learned should happen? ",
+          "rationale": "The student reflects on how the extensive prelab shaped their problem-solving experience, noting it removed surprises but still allowed troubleshooting when results didn't match expectations.",
+          "why_interesting": "It reveals a tension between predictability from prelab knowledge and the authentic troubleshooting experience during the lab, suggesting a nuanced view of what 'problem-solving' means when the answer is already partly known."
+        },
+        {
+          "quote_id": "I02-Q003",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I02-T022"
+          ],
+          "cited_text": "Student 1: We were not allowed to ask questions for some time for all of their tasks, which makes sense. But I mean, I don't know if it makes sense because we don't necessarily know anything about the experimental setup. It's not everyone who does that. ",
+          "rationale": "The student describes a restriction on asking questions during part of the lab, which complicates their problem-solving process since they lacked prior exposure to the setup.",
+          "why_interesting": "It highlights tension between instructional design (restricting questions to encourage independence) and students' felt lack of preparedness, producing ambivalence ('I don't know if it makes sense')."
+        },
+        {
+          "quote_id": "I02-Q004",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I02-T023"
+          ],
+          "cited_text": "Student 3: It's really hard to understand the experiments and setup the 1st 20 minutes. ",
+          "rationale": "The student names a concrete problem-solving obstacle: the initial difficulty understanding the experimental setup in the first 20 minutes.",
+          "why_interesting": "It quantifies the friction point at the start of the lab, suggesting onboarding time is a major hurdle to effective problem-solving."
+        }
+      ],
+      "codes_involved": [
+        "1.a"
+      ],
+      "themes_involved": [
+        "1"
+      ],
+      "interviews_involved": [
+        "I01",
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "tension",
+      "title": "Restricted exploration: knowledge-limited vs. equipment-limited autonomy",
+      "description": "I01 students frame their main obstacle as an equipment/calibration issue external to their knowledge (polarizers not calibrated), implying competence was undermined by faulty equipment. I02's Student 3 instead attributes limited ability to explore/adjust the setup to their own limited subject knowledge, locating the limitation internally rather than in the equipment itself.",
+      "quote_ids": [
+        "I01-Q012",
+        "I02-Q006"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I01-Q012",
+          "interview_id": "I01",
+          "code": "3.a",
+          "theme_id": "3",
+          "speakers": [
+            "Student 2"
+          ],
+          "turn_ids": [
+            "I01-T025"
+          ],
+          "cited_text": "Student 2: Yes, it did. When we got up to this table, it was much easier. But I think the polarization was still difficult to get right because we had to use these other polarizers to make them, you know, talk together. So I think it would be nice for the future to have the polarizers be aligned well so that if you're, for example, at 0 degrees, it means it's X-polarized. if it's at 90 degrees, it would be bipolarizing. That would make the experiment much easier. Also because it was not something that was very much focused on in the pre-lab. It was sort of very conceptual with 0 and 90 degrees. But even though that was like the entire problem of our session. So I think it would be, I think, easier for us if the polarizers worked from the beginning. ",
+          "rationale": "The student explicitly discusses difficulties with polarizer equipment and suggests equipment improvements (pre-aligned polarizers), which centers on laboratory equipment.",
+          "why_interesting": "It shows how equipment design choices (lack of standardized alignment) directly shaped the students' lab experience and frustration."
+        },
+        {
+          "quote_id": "I02-Q006",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I02-T028"
+          ],
+          "cited_text": "Student 3: Yeah, but also sort of limited, actually. We didn't have a lot of things we could adjust on. Also, I don't didn't know what anything did, so. No, I think it was like our knowledge on the subject was sort of limited, which would limit our ability to adjust on different things. ",
+          "rationale": "The student links limited ability to experiment with the setup directly to limited subject knowledge, illustrating how understanding constraints problem-solving exploration.",
+          "why_interesting": "It suggests that the sense of exploratory freedom in the lab is bounded by students' conceptual knowledge, not just equipment design."
+        }
+      ],
+      "codes_involved": [
+        "1.a",
+        "3.a"
+      ],
+      "themes_involved": [
+        "1",
+        "3"
+      ],
+      "interviews_involved": [
+        "I01",
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "contradiction",
+      "title": "Oscilloscope familiarity: prior practice does not guarantee ease",
+      "description": "I02's Student 3 explicitly states that despite having worked with the oscilloscope a lot before, it was still hard to figure out, which contrasts with I01 students' claims that prior experience with similar optical equipment (lasers) made them comfortable and reduced novelty-related difficulty.",
+      "quote_ids": [
+        "I02-Q005",
+        "I01-Q010"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I02-Q005",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I02-T026"
+          ],
+          "cited_text": "Student 3: And just figuring out the oscilloscope, even though we've been working with it a lot early on, but like it's hard to figure out, so that takes some time as well, of course. ",
+          "rationale": "The student identifies the oscilloscope as a specific technical hurdle requiring problem-solving effort despite prior experience with it.",
+          "why_interesting": "It shows that repeated exposure to equipment doesn't guarantee fluency, revealing a persistent skills gap in using lab instruments."
+        },
+        {
+          "quote_id": "I01-Q010",
+          "interview_id": "I01",
+          "code": "3.a",
+          "theme_id": "3",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I01-T012"
+          ],
+          "cited_text": "Student 3: I've worked with some optical equipment before. I mean, this is more high-tech, but I've worked with the lasers before, so it's not, I know that my general way around how to handle them. ",
+          "rationale": "The student explicitly discusses prior experience with optical equipment and lasers, framing this lab's equipment as 'more high-tech' but still familiar, which directly matches the laboratory equipment code.",
+          "why_interesting": "It shows a gradation of equipment familiarity among students, with this student feeling comfortable despite some novelty."
+        }
+      ],
+      "codes_involved": [
+        "1.a",
+        "3.a"
+      ],
+      "themes_involved": [
+        "1",
+        "3"
+      ],
+      "interviews_involved": [
+        "I01",
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "subtlety",
+      "title": "Problem-solving framed as technical/procedural rather than conceptual",
+      "description": "Across both interviews, when asked about difficulty, students repeatedly redirect to technical/procedural challenges (setup, machines, calibration) rather than conceptual/theoretical struggles, even when prompted about theory. This suggests that for these students, the mastery experience most salient in memory is procedural fluency with equipment, not conceptual understanding, which only becomes visible when multiple such redirections are compared (I01-Q002, I02-Q001, I02-Q008, I02-Q011).",
+      "quote_ids": [
+        "I01-Q002",
+        "I02-Q001",
+        "I02-Q008",
+        "I02-Q011"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I01-Q002",
+          "interview_id": "I01",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I01-T004"
+          ],
+          "cited_text": "Student 1: I mean, it's using instruments I personally haven't used before. So getting used to using the new polarizers and working with lasers. Also making sure that, I mean, it's safe has been what's filled up most of my mind at least. ",
+          "rationale": "The student explicitly names unfamiliar instruments (polarizers, lasers) as the source of difficulty, which is a direct statement of a problem-solving challenge tied to equipment novelty.",
+          "why_interesting": "It reveals that cognitive load was split between learning new equipment and maintaining safety awareness, suggesting the lab experience was partly about managing unfamiliarity rather than purely conceptual understanding."
+        },
+        {
+          "quote_id": "I02-Q001",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I02-T017"
+          ],
+          "cited_text": "Student 1: But I think the technical part takes up a lot of time and energy. At least I uses on this lab, so I mean, yes, that was a little bit about the theory, but also a lot about just understanding the setup and what to do with memory. ",
+          "rationale": "The student explicitly frames the lab experience as dominated by 'technical' demands—understanding the setup—rather than theory, which reflects a problem-solving challenge of navigating unfamiliar equipment.",
+          "why_interesting": "It shows that for this student, the cognitive/time investment of the lab is perceived as mostly about mastering procedure and setup rather than applying physics concepts."
+        },
+        {
+          "quote_id": "I02-Q008",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I02-T054"
+          ],
+          "cited_text": "Student 1: The machines and the setup, the technical stuff, it takes more time to get used to and to be comfortable with. For me, at least, it's like, and it's always been like that in all that's that that's like a big barrier, and you can't really, you don't pass it every three hours. I just don't like the short labs. ",
+          "rationale": "The student explicitly calls the technical/machine aspect a 'big barrier' that takes time to overcome, central to their problem-solving struggle in the lab.",
+          "why_interesting": "It expresses frustration that short lab sessions don't allow enough time to work past the technical barrier, impacting overall learning experience."
+        },
+        {
+          "quote_id": "I02-Q011",
+          "interview_id": "I02",
+          "code": "3.a",
+          "theme_id": "3",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I02-T019"
+          ],
+          "cited_text": "Student 1: Some of it, but some of it is not connected to theory from the lectures because it's just how the machine works or how the setup is, because we don't do that in the lectures. ",
+          "rationale": "The student distinguishes equipment-specific knowledge ('how the machine works') from lecture theory, directly addressing the laboratory equipment code.",
+          "why_interesting": "It highlights a perceived gap between lecture content and practical equipment knowledge, which students must learn ad hoc in lab."
+        }
+      ],
+      "codes_involved": [
+        "1.a",
+        "3.a"
+      ],
+      "themes_involved": [
+        "1",
+        "3"
+      ],
+      "interviews_involved": [
+        "I01",
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "subtlety",
+      "title": "Engagement is uneven across different phases of the lab",
+      "description": "Positive engagement language (fun, nice, curious) is typically tied to the problem-solving/discovery phase of the lab (getting interference, seeing visual quantum effects, personalized TA time), whereas negative/flat affect emerges once students move into repetitive data collection, as seen in I02-Q017, suggesting that enjoyment is phase-dependent rather than a stable trait of the lab experience.",
+      "quote_ids": [
+        "I01-Q015",
+        "I02-Q018",
+        "I02-Q017"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I01-Q015",
+          "interview_id": "I01",
+          "code": "3.c",
+          "theme_id": "3",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I01-T027"
+          ],
+          "cited_text": "Student 1: I mean, now I don't know how much further on it is, but it really feels like a quantum experiment. So like I was kind of curious, like personally I haven't really looked into quantum before the quantum course. So it feels like very great to actually see now it's quantum, now it's not, right? Where the lab for quantum we did before this, it just like felt like something that was just there to be there. ",
+          "rationale": "The student expresses curiosity and positive engagement with the quantum nature of the experiment, contrasting it with a less engaging quantum lab previously, fitting the enjoyment/engagement code.",
+          "why_interesting": "It reveals how the tangible, visual quantum behavior (interference appearing/disappearing) sparked genuine interest, unlike a prior lab that felt perfunctory."
+        },
+        {
+          "quote_id": "I02-Q018",
+          "interview_id": "I02",
+          "code": "3.c",
+          "theme_id": "3",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I02-T052"
+          ],
+          "cited_text": "Student 1: But of course it's really like a nice thing about this lab is that we have one TA for one group, so of course also. We've never gotten to do that before, having a sort of a private lecture. ",
+          "rationale": "The student expresses positive engagement by praising the 'nice' aspect of having a dedicated TA per group, likening it to a private lecture.",
+          "why_interesting": "It shows that personalized attention from TAs is a highly valued, enjoyable element rarely experienced elsewhere in their coursework."
+        },
+        {
+          "quote_id": "I02-Q017",
+          "interview_id": "I02",
+          "code": "3.c",
+          "theme_id": "3",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I02-T043"
+          ],
+          "cited_text": "Student 3: Well, of course, it's always a little boring in the end when we've gotten everything figured out and we just have to take data and, you know, do measurements over and over again. That's, you know, always that's just waiting time, basically. Of course, we could have spent that time more productively doing other things that we didn't today, and that's how it usually goes when we're in the lab, I guess. ",
+          "rationale": "The student describes repetitive data-taking as 'boring,' directly addressing the enjoyment/engagement code but with a negative valence.",
+          "why_interesting": "It reveals that engagement drops once the intellectual problem-solving phase ends and routine measurement begins, suggesting uneven engagement across lab phases."
+        }
+      ],
+      "codes_involved": [
+        "3.c"
+      ],
+      "themes_involved": [
+        "3"
+      ],
+      "interviews_involved": [
+        "I01",
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "emerging_pattern",
+      "title": "Perceived usefulness is deferred/retrospective, not immediate",
+      "description": "Both I02 students who discuss future usefulness express a vague, deferred sense that the lab will matter later rather than articulating concrete present-day utility: Student 2 cites only a modest boost in understanding lecture material despite not valuing lab work, and Student 3 explicitly says the relevance will only become clear in hindsight. This pattern of uncertain, delayed utility judgment is not captured by a single existing subtheme label but recurs across both quotes.",
+      "quote_ids": [
+        "I02-Q019",
+        "I02-Q020"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I02-Q019",
+          "interview_id": "I02",
+          "code": "3.d",
+          "theme_id": "3",
+          "speakers": [
+            "Student 2"
+          ],
+          "turn_ids": [
+            "I02-T048"
+          ],
+          "cited_text": "Student 2: I think I understand the lecture material a little bit better. So, that way it helps, but I'm more from a theoretical physics background, so of course lab never really was my thing. ",
+          "rationale": "The student assesses usefulness by noting improved understanding of lecture material, directly responding to the perceived usefulness question despite personal bias against lab work.",
+          "why_interesting": "It shows a qualified endorsement of usefulness, filtered through the student's theoretical identity and lukewarm attitude toward labs."
+        },
+        {
+          "quote_id": "I02-Q020",
+          "interview_id": "I02",
+          "code": "3.d",
+          "theme_id": "3",
+          "speakers": [
+            "Student 3"
+          ],
+          "turn_ids": [
+            "I02-T049"
+          ],
+          "cited_text": "Student 3: So, no, I'm sure it benefits in a different number of ways. It's just hard to put a finger exactly where and how, but that's usually something you will be able to answer that question later on, because then you're like: Ah, actually, that's what we did in lab, and so you can't really just have the lab, know exactly what's relevant and what to take from here and so on, I think… [unsure] ",
+          "rationale": "The student acknowledges the lab 'benefits in a different number of ways' even though its usefulness is hard to pinpoint immediately, directly addressing perceived usefulness.",
+          "why_interesting": "It reveals a deferred or retrospective sense of usefulness, where value becomes apparent only later rather than during the lab itself."
+        }
+      ],
+      "codes_involved": [
+        "3.d"
+      ],
+      "themes_involved": [
+        "3"
+      ],
+      "interviews_involved": [
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "emerging_pattern",
+      "title": "Perceived gap between lecture theory and hands-on equipment knowledge",
+      "description": "Students in both interviews note that lecture theory does not prepare them for equipment-specific knowledge, with I01 students noting polarizer angle conventions were 'conceptual' in prelab but not practically detailed, and I02's Student 1 stating that machine/setup knowledge is simply not covered in lectures. This recurring theory-practice gap is an emerging pattern about curriculum structure rather than a specific coded subtheme.",
+      "quote_ids": [
+        "I01-Q007",
+        "I02-Q011"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I01-Q007",
+          "interview_id": "I01",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 2"
+          ],
+          "turn_ids": [
+            "I01-T025"
+          ],
+          "cited_text": "Student 2: Yes, it did. When we got up to this table, it was much easier. But I think the polarization was still difficult to get right because we had to use these other polarizers to make them, you know, talk together. So I think it would be nice for the future to have the polarizers be aligned well so that if you're, for example, at 0 degrees, it means it's X-polarized. if it's at 90 degrees, it would be bipolarizing. That would make the experiment much easier. Also because it was not something that was very much focused on in the pre-lab. It was sort of very conceptual with 0 and 90 degrees. But even though that was like the entire problem of our session. So I think it would be, I think, easier for us if the polarizers worked from the beginning. ",
+          "rationale": "The student narrates a sequence of problem-solving steps (switching tables, adjusting polarizers) and explicitly identifies polarizer alignment as 'the entire problem' of their session, fitting the problem-solving code well.",
+          "why_interesting": "It shows how a single equipment issue (polarizer calibration) dominated the students' troubleshooting experience and was not well prepared for by the prelab's conceptual focus."
+        },
+        {
+          "quote_id": "I02-Q011",
+          "interview_id": "I02",
+          "code": "3.a",
+          "theme_id": "3",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I02-T019"
+          ],
+          "cited_text": "Student 1: Some of it, but some of it is not connected to theory from the lectures because it's just how the machine works or how the setup is, because we don't do that in the lectures. ",
+          "rationale": "The student distinguishes equipment-specific knowledge ('how the machine works') from lecture theory, directly addressing the laboratory equipment code.",
+          "why_interesting": "It highlights a perceived gap between lecture content and practical equipment knowledge, which students must learn ad hoc in lab."
+        }
+      ],
+      "codes_involved": [
+        "1.a",
+        "3.a"
+      ],
+      "themes_involved": [
+        "1",
+        "3"
+      ],
+      "interviews_involved": [
+        "I01",
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "other_pattern",
+      "title": "Group size and social dynamics adding to confusion",
+      "description": "I02's Student 1 explicitly notes that being four people in the lab added to the confusion of getting an overview of the setup, an observation about social/group dynamics affecting the lab experience that falls outside the core self-efficacy/identity/takeaway subthemes.",
+      "quote_ids": [
+        "I02-Q007"
+      ],
+      "confidence": "speculative",
+      "quotes": [
+        {
+          "quote_id": "I02-Q007",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I02-T051"
+          ],
+          "cited_text": "Student 1: [inaudible] But I don't know. I think it's difficult to, so I mean it's been a long time since I've been in the lab and I think it's difficult to come into a lab and we have an overview of everything and it just it takes more time and it's confusing and when you're 4 people it's even more confusing and yeah. ",
+          "rationale": "The student describes the difficulty of entering a lab and gaining an overview, especially in a group, as part of their problem-solving experience.",
+          "why_interesting": "It reveals how group dynamics and unfamiliarity with lab routines add to confusion and slow down learning in the moment."
+        }
+      ],
+      "codes_involved": [
+        "1.a"
+      ],
+      "themes_involved": [
+        "1"
+      ],
+      "interviews_involved": [
+        "I02"
+      ],
+      "checks": []
+    },
+    {
+      "finding_type": "other_pattern",
+      "title": "Time pressure and lab session length as a source of frustration",
+      "description": "I02's Student 1 explicitly frames short lab sessions as a barrier preventing students from working past technical difficulties, pointing to institutional/scheduling constraints as a stressor distinct from the coded self-efficacy or takeaway themes.",
+      "quote_ids": [
+        "I02-Q008"
+      ],
+      "confidence": "moderate",
+      "quotes": [
+        {
+          "quote_id": "I02-Q008",
+          "interview_id": "I02",
+          "code": "1.a",
+          "theme_id": "1",
+          "speakers": [
+            "Student 1"
+          ],
+          "turn_ids": [
+            "I02-T054"
+          ],
+          "cited_text": "Student 1: The machines and the setup, the technical stuff, it takes more time to get used to and to be comfortable with. For me, at least, it's like, and it's always been like that in all that's that that's like a big barrier, and you can't really, you don't pass it every three hours. I just don't like the short labs. ",
+          "rationale": "The student explicitly calls the technical/machine aspect a 'big barrier' that takes time to overcome, central to their problem-solving struggle in the lab.",
+          "why_interesting": "It expresses frustration that short lab sessions don't allow enough time to work past the technical barrier, impacting overall learning experience."
+        }
+      ],
+      "codes_involved": [
+        "1.a"
+      ],
+      "themes_involved": [
+        "1"
+      ],
+      "interviews_involved": [
+        "I02"
+      ],
+      "checks": []
+    }
+  ],
+  "possible_duplicates": []
+}

@@ -1,0 +1,26 @@
+.venv
+*:MSHIELD
+# Windows junk
+*:Zone.Identifier
+Thumbs.db
+desktop.ini
+*.Zone.Identifier
+__pycache__/
+__init__.py
+.env
+
+# Interview transcripts (private: raw and segmented student data)
+transcripts/*
+!transcripts/example_*.txt
+processed_transcripts/*
+!processed_transcripts/I01.json
+!processed_transcripts/I02.json
+
+visualize.ipynb
+
+# Pipeline outputs (contain verbatim student quotes): only the two examples (I01, I02) are committed
+stage_1_results/*/
+!stage_1_results/I01/
+!stage_1_results/I02/
+outputs_stage_1/
+outputs_stage_2/
