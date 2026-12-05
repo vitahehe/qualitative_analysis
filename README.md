@@ -4,7 +4,7 @@ A two-stage pipeline for automated qualitative analysis of physics-lab student i
 
 ## Pipeline Overview
 
-'''text
+```text
 Raw transcript (.txt)
     ↓
 [Stage 1: per interview]
@@ -20,8 +20,7 @@ pass1.json, pass2.json                                     → stage_1_results/
     ↓
 aggregate_data.json, aggregate_report.md                   → stage_1_results/
 pattern_findings.json, pattern_findings.md                 → stage_2_results/
-'''
-
+```
 ## Setup and Claude API
 
 Install the dependencies (Python 3.10 or newer) from the repository root. `requirements.txt` .
