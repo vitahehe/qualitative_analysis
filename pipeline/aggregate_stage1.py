@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 pipeline/aggregate_stage1.py
 
@@ -80,14 +79,12 @@ def check_interview(interview_dir: Path, codebook: dict) -> dict:
     if pass1 is None or pass2 is None:
         return result
 
-    # number of students who speak in the transcript (absent in older results)
     if pass1.get("student_speakers") is not None:
         result["n_students"] = len({s.lower() for s in pass1["student_speakers"]})
 
     # Pass 1: one complete call per theme
     calls = pass1.get("api_calls")
     if calls is None and (interview_dir / "metadata.json").exists():
-        # results made before the stop_reasons moved into pass1/pass2.json
         meta = json.loads((interview_dir / "metadata.json").read_text(encoding="utf-8"))
         calls = meta.get("pass1_usage_per_theme")
         result["pass2_stop_reason"] = meta.get("pass2_stop_reason")

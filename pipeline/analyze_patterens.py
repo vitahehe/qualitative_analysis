@@ -21,8 +21,7 @@ Pass 2 records, and checks deterministically:
   - possible duplicates (findings of different types citing mostly the same quotes)
 
 Writes <outdir>/pattern_findings.json and <outdir>/pattern_findings.md
-(default outdir: stage_2_results). Existing results are never overwritten
-unless --overwrite is given.
+(default outdir: stage_2_results). Existing results are never overwritten.
 """
 
 import argparse
