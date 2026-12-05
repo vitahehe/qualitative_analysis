@@ -4,7 +4,7 @@ A two-stage pipeline for automated qualitative analysis of physics-lab student i
 
 ## Pipeline Overview
 
-
+'''
 Raw transcript (.txt)
     ↓
 [Stage 1: per interview]
@@ -20,6 +20,8 @@ pass1.json, pass2.json                                     → stage_1_results
     ↓
 aggregate_data.json, aggregate_report.md                   → stage_1_results/
 pattern_findings.json, pattern_findings.md                 → stage_2_results/
+
+'''
 
 ## Setup and Claude API
 
@@ -38,37 +40,37 @@ ANTHROPIC_API_KEY=COPY YOURS
 
 ## Transcripts
 
-Raw transcripts go in `transcripts/` as plain-text `.txt` files . FOLLOW THE RULES FOR TRANSCRIPTS:
+Raw transcripts go in transcripts/ as plain-text .txt files . FOLLOW THE RULES FOR TRANSCRIPTS:
 
 
 - **Do not put the label and the speech on the same line** (`Student 1: I think…` is not recognised as a turn).
 - **One speaker label per line, on its own line, followed by that speaker's speech** on the next line(s). Blank lines between turns are fine, and a turn may span several lines.
 - **Students are labelled `Student N`** : the word Student, a space, a number and optionally a colon, nothing else (no name). Only these turns are treated as citable evidence, so every student must have a number, even in a one-student interview.
 - **The interviewer is labelled `Interviewer`** (`interviewer` and `Interviewer:` also work). Do not use the interviewer's real name: any other label (including a name) is not recognised.
-- **Everything before the first speaker label is ignored.** Use these header lines for recording details (e.g. date, lab, student genders, `level: bachelors`), but don't include people's names there either.
-- Language does not matter (English and Danish transcripts both work). Notes such as `[inaudible]` or `[agreement]` may stay in the text.
+- **Everything before the first speaker label is ignored.** Use these header lines for recording details (e.g. date, lab, student genders, level: bachelors), but don't include people's names there either.
+- Language does not matter (English and Danish transcripts both work). Notes such as [inaudible] or [agreement] may stay in the text.
 
 ## Running the Pipeline
 
 Run all commands from the repository root with the virtual environment active. The commands below reproduce the two committed examples. Use the same interview ID (`I01`, `I02`, …) for segmentation and Stage 1 every interview needs its own ID.
 
-# 1. Segment each transcript into speaker turns (local).
+### 1. Segment each transcript into speaker turns (local).
 python pipeline/segment_transcript.py --input transcripts/example_kvant1_bachelors.txt \
   --interview-id I01
 python pipeline/segment_transcript.py --input transcripts/example_qmemory_masters.txt \
   --interview-id I02
 
-# 2. Stage 1 for each interview: Pass 1 + Pass 2 (API needed)
+### 2. Stage 1 for each interview: Pass 1 + Pass 2 (API needed)
 python pipeline/pipeline.py --interview-id I01 --processed processed_transcripts/I01.json
 python pipeline/pipeline.py --interview-id I02 --processed processed_transcripts/I02.json
 
-# 3. Aggregate all interviews in the folder (local)
+### 3. Aggregate all interviews in the folder (local)
 python pipeline/aggregate_stage1.py stage_1_results codebook.yaml
 
-# 4. Stage 2 pattern finding across interviews (1 API call)
+### 4. Stage 2 pattern finding across interviews (1 API call)
 python pipeline/analyze_patterens.py --stage1-dir stage_1_results --outdir stage_2_results
 
-5. Open `visualize_results.ipynb` (Jupyter or VS Code) and run all cells to plot the results.
+### 5. Open `visualize_results.ipynb` (Jupyter or VS Code) and run all cells to plot the results.
 
 
 
