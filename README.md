@@ -4,7 +4,7 @@ A two-stage pipeline for automated qualitative analysis of physics-lab student i
 
 ## Pipeline Overview
 
-'''
+'''text
 Raw transcript (.txt)
     ↓
 [Stage 1: per interview]
@@ -12,7 +12,7 @@ Raw transcript (.txt)
     ├─ Pass 1: find evidence in student turns (citations)  (1 API call per theme)
     └─ Pass 2: interpret each quote (forced tool use)      (1 API call)
     ↓
-pass1.json, pass2.json                                     → stage_1_results
+pass1.json, pass2.json                                     → stage_1_results/
     ↓
 [Stage 2: across interviews]
     ├─ Aggregate: integrity checks, coverage, co-occurrence (local)
@@ -20,7 +20,6 @@ pass1.json, pass2.json                                     → stage_1_results
     ↓
 aggregate_data.json, aggregate_report.md                   → stage_1_results/
 pattern_findings.json, pattern_findings.md                 → stage_2_results/
-
 '''
 
 ## Setup and Claude API
